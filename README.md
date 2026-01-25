@@ -1,5 +1,7 @@
 # React Rendering Process
 
+> Understanding how React renders components recursively
+
 We talk a lot about "rendering" in React, but oftentimes we lump together the 3 phases of the rendering process. Understanding the distinction between these phases can help us in determining a good strategy for improving the performance of our React apps.
 
 ---
